@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mentions légales & confidentialité · Gîte de la Calade</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{--sage:#6B855A;--sage-deep:#435638;--linen:#D9E3CB;--ink:#2C3128;--lavender:#7C6FA8;--line:#B6C6A4;
   --display:"Marcellus",Georgia,serif;--body:"Figtree","Segoe UI",system-ui,sans-serif;color-scheme:light}
@@ -35,7 +35,7 @@ section[lang].on{display:block}
 </head>
 <body>
 <header><div class="wrap">
-  <a class="mark" href="./">GÎTE DE LA CALADE</a>
+  <a class="mark" href="/">GÎTE DE LA CALADE</a>
   <div class="langs" role="group" aria-label="Sprache / Language / Langue">
     <button data-lang="de">DE</button><button data-lang="en">EN</button><button data-lang="fr">FR</button>
   </div>
@@ -68,7 +68,7 @@ Téléphone : +1 650 319 8930 · <a href="https://www.cloudflare.com" rel="noope
 <p><strong>Liens externes.</strong> Les liens vers Gîtes de France, Google Maps, Instagram et OpenStreetMap ne transmettent aucune donnée tant que vous ne cliquez pas dessus. Ensuite, la politique de confidentialité du site concerné s’applique.</p>
 <p><strong>Vos droits.</strong> Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité de vos données. Pour les exercer, écrivez-nous à l’adresse ci-dessus. Vous pouvez également introduire une réclamation auprès de la CNIL (3, place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, <a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>).</p>
 <p class="note">Dernière mise à jour : décembre 2026. En cas de divergence entre les versions linguistiques, la version française fait foi.</p>
-<a class="back" href="./">← Retour au site</a>
+<a class="back" href="/">← Retour au site</a>
 </section>
 
 <!-- ===================== DEUTSCH ===================== -->
@@ -96,7 +96,7 @@ Telefon: +1 650 319 8930 · <a href="https://www.cloudflare.com" rel="noopener">
 <p><strong>Externe Links.</strong> Links zu Gîtes de France, Google Maps, Instagram und OpenStreetMap übertragen keine Daten, solange Sie nicht darauf klicken. Danach gilt die Datenschutzerklärung der jeweiligen Seite.</p>
 <p><strong>Ihre Rechte.</strong> Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragbarkeit. Schreiben Sie uns dazu an die oben genannte Adresse. Sie können sich zudem bei der französischen Datenschutzbehörde CNIL beschweren (3, place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, <a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>).</p>
 <p class="note">Stand: Dezember 2026. Bei Abweichungen zwischen den Sprachfassungen gilt die französische Fassung.</p>
-<a class="back" href="./">← Zurück zur Website</a>
+<a class="back" href="/de/">← Zurück zur Website</a>
 </section>
 
 <!-- ===================== ENGLISH ===================== -->
@@ -124,7 +124,7 @@ Phone: +1 650 319 8930 · <a href="https://www.cloudflare.com" rel="noopener">ww
 <p><strong>External links.</strong> Links to Gîtes de France, Google Maps, Instagram and OpenStreetMap send no data until you click them. After that, the privacy policy of that website applies.</p>
 <p><strong>Your rights.</strong> You have the right to access, rectify, erase, restrict, object to and port your data. To exercise them, write to us at the address above. You can also lodge a complaint with the French data protection authority CNIL (3, place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, <a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>).</p>
 <p class="note">Last updated: December 2026. If the language versions differ, the French version prevails.</p>
-<a class="back" href="./">← Back to the website</a>
+<a class="back" href="/en/">← Back to the website</a>
 </section>
 
 </main>
@@ -136,8 +136,8 @@ function setLang(l){
   try{localStorage.setItem("lang",l)}catch(e){}
 }
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
-let start="";
-try{start=localStorage.getItem("lang")||""}catch(e){}
+let start=(location.hash||"").slice(1);
+if(!["de","en","fr"].includes(start)){start="";try{start=localStorage.getItem("lang")||""}catch(e){}}
 if(!start){const n=(navigator.language||"fr").slice(0,2);start=["de","en","fr"].includes(n)?n:"en"}
 setLang(start);
 </script>

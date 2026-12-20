@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gîte de la Calade · Gîte avec piscine à Caussiniojouls, Hérault</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="description" content="Maison de campagne pour 4 à 6 personnes avec piscine et vue jusqu'à la mer, à Caussiniojouls (AOC Faugères, Hérault). Ferienhaus mit Pool in Südfrankreich. Holiday home with pool.">
+<link rel="canonical" href="https://terredusoleil.fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gîte de la Calade">
+<meta property="og:title" content="Gîte de la Calade · Caussiniojouls, Hérault">
+<meta property="og:description" content="Maison de campagne avec piscine et vue jusqu'à la mer, pour 4 à 6 personnes. Labellisé Gîtes de France.">
+<meta property="og:url" content="https://terredusoleil.fr/">
+<meta property="og:image" content="https://terredusoleil.fr/img/hero.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* Layout: postcard-strip identity. A sage band carries the name like on Sibylle's cards; photos sit as tilted postcards; sections alternate linen and sage. */
+:root{
+  --sage:#6B855A;        /* main colour from the postcard band */
+  --sage-deep:#435638;   /* text on light, buttons */
+  --sage-pale:#C3D1AB;   /* mid sage surface for bands */
+  --linen:#D9E3CB;       /* page ground: light sage */
+  --ink:#2C3128;         /* body text */
+  --lavender:#7C6FA8;    /* playful accent from the garden */
+  --clay:#B5523B;        /* tiny warm accent from the textiles */
+  --line:#B6C6A4;
+  --display:"Marcellus","Trajan Pro","Cinzel",Georgia,serif;
+  --body:"Figtree","Segoe UI",system-ui,sans-serif;
+  --hand:"Caveat","Bradley Hand","Segoe Print",cursive;
+  --gutter-l:max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(16px, env(safe-area-inset-right, 0px));
+  --head:63px;
+  --screen:calc(100svh - var(--head));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head);scroll-snap-type:y proximity}
+body{margin:0;background:var(--linen);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--linen)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.08em;text-transform:uppercase;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.6rem,3.4vw,2.4rem);color:var(--sage-deep)}
+h3{font-size:1.05rem;letter-spacing:.12em}
+p{margin:0}
+.hand{font-family:var(--hand);font-size:1.6rem;color:var(--lavender);line-height:1.1}
+:focus-visible{outline:2px solid var(--lavender);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(217,227,203,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;padding-block:12px}
+.mark{font-family:var(--display);letter-spacing:.18em;font-size:1rem;text-decoration:none;color:var(--sage-deep);white-space:nowrap}
+nav.main{display:flex;gap:18px;margin-left:auto;font-size:.92rem}
+nav.main a{text-decoration:none;color:var(--ink);opacity:.85}
+nav.main a:hover{color:var(--sage-deep);opacity:1;text-decoration:underline;text-underline-offset:4px}
+.langs{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.langs button{font:600 .75rem var(--body);letter-spacing:.06em;background:none;border:0;padding:6px 9px;cursor:pointer;color:var(--sage-deep)}
+.langs button[aria-pressed="true"]{background:var(--lavender);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--sage-deep);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:12px 20px;border-radius:999px;transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{background:var(--ink);transform:translateY(-1px)}
+.btn.small{padding:8px 14px;font-size:.85rem}
+.btn.light{background:#fff;color:var(--sage-deep)}
+.btn.light:hover{background:#F1EEF8;color:var(--lavender)}
+@media (max-width:900px){nav.main{display:none}.langs{margin-left:auto}}
+@media (max-width:460px){.mark{font-size:.8rem;letter-spacing:.12em}.bar .btn.small{display:none}}
+
+/* hero */
+.hero{position:relative;padding-block:24px 0;min-height:var(--screen);display:flex;flex-direction:column;scroll-snap-align:start}
+.hero-grid{flex:1}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:0;align-items:stretch;border-radius:4px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(44,49,40,.45)}
+.hero-photo{min-height:300px;background:url(img/hero.jpg) center/cover}
+.hero-card{background:var(--sage);color:#fff;padding:44px 36px;display:flex;flex-direction:column;gap:18px;justify-content:center;position:relative}
+.hero-card h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;letter-spacing:.14em}
+.hero-card .place{letter-spacing:.24em;text-transform:uppercase;font-size:.8rem;opacity:.9}
+.hero-card .lead{font-size:1.08rem;max-width:34ch}
+.hero-card .hand{color:#fff;opacity:.95}
+.cap{align-self:flex-start;background:var(--lavender);color:#fff;font-weight:600;font-size:.95rem;letter-spacing:.04em;padding:7px 16px;border-radius:999px}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr;grid-template-rows:1fr auto}.hero-photo{min-height:240px}.hero-card{padding:32px 24px}}
+
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;padding-block:22px;font-size:.95rem;color:var(--sage-deep)}
+.facts span{display:flex;align-items:baseline;gap:6px}
+.facts b{font-family:var(--display);font-weight:400;font-size:1.35rem;color:var(--ink)}
+
+/* sections */
+section{padding-block:64px;min-height:var(--screen);display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start}
+section>.wrap{width:100%}
+.eyebrow{display:block;margin-bottom:8px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.intro p+p{margin-top:14px}
+.intro .text{max-width:60ch;min-width:0}
+#willkommen .intro{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}
+.welcome-img{max-width:none;--bleed:calc(max(0px,(100vw - 1160px)/2) + var(--gutter-r));width:calc(100% + var(--bleed));margin-right:calc(-1 * var(--bleed));height:min(calc(var(--screen) - 96px),780px);min-height:460px;object-fit:cover;border-radius:6px 0 0 6px;box-shadow:0 18px 40px -24px rgba(44,49,40,.45)}
+@media (max-width:820px){#willkommen .intro{grid-template-columns:1fr;gap:32px}.welcome-img{--bleed:var(--gutter-r);width:calc(100% + var(--gutter-l) + var(--gutter-r));margin-left:calc(-1 * var(--gutter-l));height:62svh;min-height:340px;border-radius:0}}
+.pc{background:#fff;padding:10px 10px 34px;box-shadow:0 10px 26px -14px rgba(44,49,40,.5);position:absolute;transition:transform .35s}
+.pc img{width:100%;height:100%;object-fit:cover}
+.pc figcaption{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-family:var(--hand);font-size:1.2rem;color:var(--sage-deep)}
+.pc:hover{transform:rotate(0) scale(1.03)!important;z-index:5}
+.c1{width:58%;height:300px;left:0;top:10px;transform:rotate(-4deg)}
+.c2{width:50%;height:250px;right:0;top:120px;transform:rotate(5deg)}
+.c3{width:34%;height:170px;left:40%;top:300px;transform:rotate(-1.5deg)}
+@media (max-width:820px){.intro{grid-template-columns:1fr}}
+
+.band{background:var(--sage-pale)}
+.house-sl{margin-top:34px}
+.track.rooms{gap:0}
+.room{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);background:#fff;border-radius:6px;overflow:hidden;height:clamp(340px,calc(var(--screen) - 300px),540px);grid-template-rows:100%}
+.room img{min-height:0}
+.room img{width:100%;height:100%;object-fit:cover;display:block}
+.room .room-txt{padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:10px}
+.room .count{font-family:var(--hand);font-size:1.3rem;color:var(--lavender)}
+.room h3{font-size:clamp(1.5rem,2.4vw,2rem)}
+.room h3{color:var(--sage-deep)}
+.room p{font-size:1.02rem}
+.floorline{display:flex;gap:10px;align-items:center;margin-top:8px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+@media (max-width:760px){.room{grid-template-columns:1fr;grid-template-rows:auto;height:auto}.room img{aspect-ratio:4/3;height:auto}.room .room-txt{padding:22px 20px 26px}}
+.sl-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:18px}
+.house-sl .sl-btn{position:static;transform:none}
+.dots{display:flex;gap:8px}
+.dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
+.dots button[aria-current="true"]{background:var(--lavender);transform:scale(1.25)}
+.headrow{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.headrow p{max-width:52ch}
+
+/* garden: slideshow */
+.slides{position:relative;margin-top:36px}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:4px}
+.track::-webkit-scrollbar{display:none}
+.track>img{flex:0 0 auto;height:clamp(300px,58vh,540px);width:auto;max-width:100%;object-fit:cover;border-radius:4px;scroll-snap-align:start}
+.sl-btn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--lavender);font-size:1.2rem;cursor:pointer;box-shadow:0 8px 20px -10px rgba(0,0,0,.5)}
+.sl-btn:hover{background:var(--lavender);color:#fff}
+.sl-btn.prev{left:10px}.sl-btn.next{right:10px}
+@media (max-width:600px){.track>img{height:340px}}
+.pool-note{margin-top:44px;display:flex;gap:30px;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center}
+.pool-note div{min-width:120px}
+.pool-note b{display:block;font-family:var(--display);font-weight:400;font-size:2rem;color:var(--sage-deep)}
+.pool-note small{font-size:.85rem;color:var(--sage-deep)}
+
+
+/* surroundings */
+.signs{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:8px}
+.signs li{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:14px;font-size:.98rem}
+.signs .km{font-variant-numeric:tabular-nums;font-weight:600;font-size:.8rem;text-align:center;background:var(--sage);color:#fff;padding:4px 0;border-radius:3px 12px 12px 3px}
+.signs .km.here{background:var(--lavender)}
+.trips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.trips span{border:1px solid var(--sage);color:var(--sage-deep);border-radius:999px;padding:6px 14px;font-size:.9rem;background:#F4F6EF}
+
+/* reviews (static, from Gîtes de France) */
+.reviews{background:var(--sage);color:#fff}
+.reviews h2{color:#fff}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:10px}
+.stars{letter-spacing:4px;color:#F3E3A2;font-size:1.2rem}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:34px}
+.rv{margin:0;background:#FBF9F3;color:#2C3128;border-radius:4px;padding:24px 22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 16px 30px -20px rgba(0,0,0,.5);transform:rotate(-1.2deg);transition:transform .25s ease}
+.rv:nth-child(even){transform:rotate(1deg)}
+.rv:hover{transform:rotate(0) translateY(-3px)}
+.rv .stars{font-size:.95rem;letter-spacing:3px;color:#C9A227}
+.rv blockquote{margin:0;font-size:1rem;flex:1}
+.rv blockquote::before{content:"“";font-family:var(--display);font-size:2.6rem;line-height:0;vertical-align:-.45em;margin-right:4px;color:var(--sage);opacity:.7}
+.rv cite{font-style:normal;font-family:var(--hand);font-size:1.4rem;color:var(--lavender)}
+.rev-more{margin-top:30px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+@media (max-width:1080px){.rgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.rgrid{grid-template-columns:1fr}.rv,.rv:nth-child(even){transform:none}}
+@media (prefers-reduced-motion:reduce){.rv{transition:none}}
+
+/* practical */
+.prac{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.prac div{border-top:2px solid var(--sage);padding-top:14px}
+.prac h3{color:var(--sage-deep);margin-bottom:8px}
+.prac ul{margin:0;padding-left:18px}
+.prac li{margin-bottom:4px}
+@media (max-width:820px){.prac{grid-template-columns:1fr}}
+
+/* booking */
+.book{background:var(--sage-deep);color:#fff;text-align:center}
+.book .wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
+.book h2{color:#fff}
+.book p{max-width:56ch;opacity:.92}
+.book .price{font-family:var(--display);font-size:1.3rem;letter-spacing:.1em}
+.gdf{display:flex;align-items:center;gap:12px;font-size:.85rem;opacity:.9}
+.gdf img{width:54px;height:54px;background:#fff;border-radius:50%;padding:3px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.host{display:flex;gap:20px;align-items:center}
+.host img{width:170px;height:170px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 6px 18px -10px rgba(0,0,0,.4)}
+.clist{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.clist li{display:grid;grid-template-columns:110px 1fr;gap:10px;font-size:.98rem}
+.clist span{color:var(--sage);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding-top:3px}
+.clist a{text-decoration-color:var(--sage);text-underline-offset:3px;overflow-wrap:anywhere}
+@media (max-width:820px){.contact{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:.85rem;color:var(--sage-deep);scroll-snap-align:end}
+footer .legal{color:var(--sage-deep);text-underline-offset:3px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;scroll-snap-type:none}.pc,.btn{transition:none}}
+/* surroundings map */
+.surround{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;margin-top:36px}
+.mapfig{margin:0;min-width:0}
+.map{width:100%;display:block;border-radius:8px;box-shadow:0 18px 40px -26px rgba(44,49,40,.5)}
+.map .land{fill:#EEF1E7}.map .sea{fill:#C9D8E2}
+.map .sea-t{font-family:var(--hand);font-size:20px;fill:#5D7890}
+.map .ring{fill:none;stroke:var(--sage);stroke-width:1;stroke-dasharray:2 6;opacity:.7}
+.map .ring-t{font:600 10px var(--body);fill:var(--sage);opacity:.8;paint-order:stroke;stroke:#EEF1E7;stroke-width:4px}
+.map .pt circle{fill:#B9C2AE;stroke:#fff;stroke-width:2;transition:r .2s,fill .2s,opacity .2s;opacity:.55}
+.map .pt text{font:600 12.5px var(--body);fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round;opacity:0;transition:opacity .2s;pointer-events:none}
+.surround[data-c="city"] .pt.city circle{fill:var(--sage-deep);opacity:1}
+.surround[data-c="water"] .pt.water circle{fill:#4F7FA8;opacity:1}
+.surround[data-c="art"] .pt.art circle{fill:var(--lavender);opacity:1}
+.map .pt.on circle{r:9}.map .pt.on text{opacity:1}
+.map .home circle{fill:var(--clay)}.map .home path{fill:#fff}
+.map .home-t{font-family:var(--hand);font-size:17px;fill:var(--clay);paint-order:stroke;stroke:#EEF1E7;stroke-width:4px}
+.map .home .halo{fill:var(--clay);opacity:0;transform-origin:center;transition:opacity .25s}
+.map .home.on .halo{opacity:.22}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab{font:500 .88rem var(--body);border:1px solid var(--sage);background:transparent;color:var(--sage-deep);border-radius:999px;padding:7px 14px;cursor:pointer;transition:background .2s,color .2s}
+.tab:hover{background:#EEF1E7}
+.tab[aria-selected="true"]{background:var(--sage-deep);border-color:var(--sage-deep);color:#fff}
+.tab.water[aria-selected="true"]{background:#4F7FA8;border-color:#4F7FA8}
+.tab.art[aria-selected="true"],.tab.sport[aria-selected="true"]{background:var(--lavender);border-color:var(--lavender)}
+.places{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.places li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 10px;border-bottom:1px solid var(--line);cursor:default;border-radius:4px;transition:background .15s}
+.places li:hover .nm,.places li:focus .nm,.places li.on .nm{color:var(--lavender)}
+.places li:focus{outline:none}
+.places .nm{font-size:1rem}
+.places .km{font-variant-numeric:tabular-nums;font-size:.85rem;font-weight:600;color:var(--sage-deep);white-space:nowrap}
+.places .km.here{color:var(--lavender)}
+.explore{min-height:340px}
+.map-note{margin-top:14px;font-size:.8rem;font-style:italic;color:var(--sage-deep)}
+@media (max-width:900px){.surround{grid-template-columns:1fr;gap:24px}.explore{min-height:0}}
+
+/* ===== mobile menu ===== */
+.menu-btn{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:transparent;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;flex:0 0 auto}
+.menu-btn span{display:block;width:18px;height:2px;border-radius:2px;background:var(--sage-deep);transition:transform .25s,opacity .2s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+nav.main .nav-book{display:none}
+@media (max-width:1080px){
+  :root{--head:67px}
+  .menu-btn{display:flex}
+  .langs{margin-left:auto}
+  nav.main{display:flex;position:fixed;left:0;right:0;top:var(--head);flex-direction:column;gap:0;margin:0;padding:8px var(--gutter-r) 22px var(--gutter-l);background:var(--linen);border-bottom:1px solid var(--line);box-shadow:0 24px 40px -28px rgba(44,49,40,.5);font-size:1.15rem;max-height:calc(100svh - var(--head));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
+  nav.main.open{opacity:1;visibility:visible;transform:none}
+  nav.main a{padding:12px 4px;border-bottom:1px solid var(--line);font-family:var(--display);letter-spacing:.1em;text-transform:uppercase;font-size:1rem;color:var(--sage-deep);opacity:1}
+  nav.main a:hover{text-decoration:none;color:var(--lavender)}
+  nav.main .nav-book{display:inline-flex;align-self:flex-start;margin-top:18px;border:0;font-family:var(--body);text-transform:none;letter-spacing:0;color:#fff;padding:12px 20px}
+  .head-book{display:none}
+}
+@media (max-width:460px){.bar{gap:12px}}
+
+/* ===== every section fits one screen ===== */
+:root{--pad:clamp(18px,5.5vh,60px)}
+section{padding-block:var(--pad)}
+.fit{height:var(--screen);min-height:0}
+.fit>.wrap{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center}
+.hero{height:var(--screen);min-height:0}
+.hero-grid{min-height:0}
+.hero-photo{min-height:0}
+/* welcome */
+#willkommen>.wrap{display:grid;grid-template-rows:minmax(0,1fr);align-items:center}
+#willkommen .welcome-img{height:100%;min-height:0;max-height:780px}
+/* house */
+.house-sl{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:clamp(14px,3vh,34px)}
+.house-sl .track{flex:1;min-height:0}
+.room{height:auto;max-height:600px}
+.sl-nav{margin-top:clamp(8px,2vh,18px)}
+/* garden */
+#garten .slides{flex:1;min-height:0;display:flex;margin-top:clamp(14px,3vh,36px)}
+#garten .track{flex:1;min-height:0;align-items:stretch}
+#garten .track>img{height:100%;max-height:600px}
+.pool-note{margin-top:clamp(10px,3vh,44px);gap:clamp(14px,3vw,30px)}
+/* surroundings */
+.surround{flex:1;min-height:0;grid-template-rows:minmax(0,1fr);margin-top:clamp(14px,3vh,36px)}
+.mapfig{height:100%;min-height:0;container-type:size;display:flex;align-items:center;justify-content:center}
+.map{width:min(100cqw,calc(100cqh * 500 / 340));height:auto}
+.explore{min-height:0;align-self:center}
+@media (max-height:760px) and (min-width:901px){.places li{padding:9px 10px}}
+@media (min-width:821px){.headrow p{font-size:1rem}}
+
+/* phones and narrow screens */
+@media (max-width:900px){
+  .surround{grid-template-columns:1fr;grid-template-rows:minmax(120px,1fr) auto;gap:14px}
+  .explore{align-self:stretch}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:8px;gap:6px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{white-space:nowrap;padding:6px 12px;font-size:.82rem}
+  .places li{padding:8px 6px}
+  .places .nm{font-size:.92rem}
+  .map-note{margin-top:6px;font-size:.72rem}
+}
+@media (max-width:820px){
+  body{font-size:15.5px;line-height:1.5}
+  h2{font-size:clamp(1.35rem,6.4vw,1.7rem)}
+  .hand{font-size:1.3rem}
+  .eyebrow{margin-bottom:2px}
+  .headrow{gap:6px}
+  .headrow p{font-size:.92rem}
+  /* hero */
+  .hero{padding-block:12px 0}
+  .hero-grid{grid-template-rows:minmax(0,1fr) auto}
+  .hero-card{padding:20px 20px 22px;gap:10px}
+  .hero-card .lead{font-size:.95rem}
+  .hero-card .hand{display:none}
+  .hero-card .place{font-size:.68rem;letter-spacing:.16em}
+  .facts{flex-wrap:nowrap;justify-content:space-between;gap:8px;padding-block:12px;font-size:.72rem}
+  .facts>span{flex-direction:column;align-items:center;gap:0;text-align:center;line-height:1.15}
+  .facts>span>span{display:block}
+  .facts b{font-size:1.05rem}
+  .facts>span:last-child{display:none}
+  /* welcome */
+  #willkommen>.wrap{grid-template-rows:auto minmax(0,1fr);gap:16px;align-items:stretch}
+  #willkommen .welcome-img{height:100%;min-height:120px}
+  .intro p+p{margin-top:8px}
+  #willkommen p{font-size:.92rem;line-height:1.45}
+  #willkommen p[style]{margin-top:10px!important}
+  /* house */
+  .room{grid-template-rows:minmax(0,1fr) auto;height:100%;max-height:none}
+  .room img{aspect-ratio:auto;height:100%;min-height:0}
+  .room .room-txt{padding:14px 18px 16px;gap:4px}
+  .room .count{font-size:1.05rem}
+  .room h3{font-size:1.15rem}
+  .room p{font-size:.9rem}
+  .house-sl .sl-btn{width:40px;height:40px}
+  /* garden */
+  #garten .track>img{max-width:88%}
+  .pool-note b{font-size:1.4rem}
+  .pool-note small{font-size:.75rem}
+  .pool-note div{min-width:0}
+  .pool-note{flex-wrap:nowrap;justify-content:space-between}
+  /* practical */
+  .prac{gap:12px;margin-top:14px}
+  .prac div{padding-top:8px}
+  .prac h3{margin-bottom:4px;font-size:.92rem}
+  .prac li{margin-bottom:1px;font-size:.9rem}
+  /* contact */
+  .contact{gap:12px}
+  .host img{width:110px;height:110px;border-width:3px}
+  .clist{margin-top:6px;gap:8px}
+  .clist li{grid-template-columns:90px 1fr;font-size:.92rem}
+  .book .wrap{gap:12px}
+}
+@media (max-width:820px) and (max-height:700px){
+  #haus .headrow p,#umgebung .headrow p{display:none}
+}
+/* very short screens (phone in landscape): fall back to natural height */
+@media (max-height:520px){
+  .fit,.hero{height:auto;min-height:var(--screen)}
+  #willkommen .welcome-img{height:70vh}
+  .house-sl .track,#garten .track{flex:none}
+  .room{height:70vh}
+  #garten .track>img{height:70vh}
+  .mapfig{height:70vh}
+}
+
+/* robust image fill (iOS Safari): images are absolutely positioned inside stretched boxes */
+.fit{overflow:hidden}
+.welcome-img{position:relative;overflow:hidden;align-self:stretch}
+#willkommen .welcome-img{height:auto}
+.welcome-img>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.room-img{position:relative;overflow:hidden;min-height:0;min-width:0}
+.room-img>img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;display:block;aspect-ratio:auto!important}
+@media (min-width:821px){#willkommen .welcome-img{max-height:780px}}
+.room{grid-template-rows:minmax(0,1fr)}
+/* desktop: house photo frame follows the photo's own shape, so portrait photos are not cropped */
+@media (min-width:821px){
+  .room{grid-template-columns:auto minmax(0,1fr)}
+  .room .room-img{height:100%;aspect-ratio:4/3}
+  .room .room-img.p{aspect-ratio:3/4}
+  .room .room-txt{max-width:60ch}
+}
+@media (max-width:820px){.room{grid-template-rows:minmax(0,1fr) auto}}
+@media (max-width:820px){#willkommen .welcome-img{min-height:140px}.room-img{min-height:140px}}
+@media (max-height:520px){#willkommen .welcome-img{height:70vh;align-self:auto}.fit{overflow:visible}}
+
+/* surroundings: lists share one cell so the layout never jumps between tabs */
+.lists{display:grid}
+.lists>.places{grid-area:1/1}
+.lists>.places[hidden]{display:block;visibility:hidden}
+.places .nm{transition:color .15s}
+.hero{padding-bottom:24px}
+@media (max-width:820px){.hero{padding-bottom:14px}}
+.tab.water[aria-selected="true"],.tab.art[aria-selected="true"],.tab.sport[aria-selected="true"]{background:var(--sage-deep);border-color:var(--sage-deep)}
+
+/* phones: bigger surroundings map, fixed list area */
+@media (max-width:900px){
+  #umgebung .headrow p{display:none}
+  #umgebung .surround{grid-template-rows:minmax(190px,calc(100vw * 0.68)) auto;gap:10px;margin-top:10px;flex:0 1 auto}
+  #umgebung .mapfig{margin-inline:calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r))}
+  #umgebung .map{border-radius:0;box-shadow:none;width:100%;height:100%}
+  #umgebung .places li{padding:6px 4px}
+  #umgebung .places .nm,#umgebung .places .km{font-size:.85rem}
+  #umgebung .tabs{margin-bottom:4px}
+  #umgebung .map-note{margin-top:4px}
+}
+
+/* one consistent green ground; sections separated by a fine line */
+.map .land{fill:#F0F4EA}
+
+/* rich olive band (Das Haus) */
+.olive{background:var(--sage);color:#fff}
+.olive h2{color:#fff}
+.olive .hand{color:#E4DDF6}
+.olive .headrow p{color:#fff;opacity:.95}
+.olive .room{color:var(--ink)}
+.olive .dots button{background:rgba(255,255,255,.45)}
+.olive .dots button[aria-current="true"]{background:#fff}
+#umgebung .map{box-shadow:0 18px 40px -26px rgba(44,49,40,.55)}
+
+@media (max-width:820px){#willkommen h2{display:none}#willkommen .eyebrow{font-size:1.45rem;margin-bottom:4px}#willkommen .text p{font-size:.9rem;line-height:1.45}}
+/* desktop: wider content, symmetric welcome, garden text beside the slideshow */
+@media (min-width:1081px){
+  .wrap{max-width:1440px}
+}
+@media (min-width:1281px){
+  .wrap{padding-left:max(40px,var(--gutter-l));padding-right:max(40px,var(--gutter-r))}
+}
+@media (min-width:1081px){
+  #willkommen .intro{gap:clamp(40px,4vw,72px)}
+  .welcome-img{--bleed:0px;width:100%;margin-right:0;border-radius:6px}
+  #garten>.wrap{display:grid;grid-template-columns:minmax(300px,.7fr) minmax(0,2fr);grid-template-rows:minmax(0,1fr);gap:clamp(36px,4vw,64px);align-items:center}
+  #garten .headrow{flex-direction:column;align-items:flex-start;justify-content:center;gap:22px}
+  #garten .headrow p{max-width:46ch}
+  #garten .slides{margin-top:0;height:100%;max-height:760px;align-self:center}
+  #garten .track>img{max-height:none}
+}
+@media (max-width:820px) and (max-height:600px){#willkommen .text p{font-size:.8rem;line-height:1.36}#willkommen .eyebrow{font-size:1.25rem}#willkommen p[style]{margin-top:6px!important}#willkommen .intro p+p{margin-top:6px}}
+@media (max-width:820px) and (max-height:700px){.prac{gap:8px;margin-top:10px}.prac div{padding-top:6px}.prac li{font-size:.85rem;line-height:1.35}}
+.places li>.nm{flex:1}.places .km{min-width:3.6em;text-align:right}.places .km.here{min-width:0}
+.places .dr{font-variant-numeric:tabular-nums;font-size:.8rem;color:var(--ink);opacity:.72;white-space:nowrap;min-width:4.4em;text-align:right}
+.band .places .dr{color:var(--ink)}
+@media (max-width:900px){#umgebung .explore{display:flex;flex-direction:column}#umgebung .tabs{order:0}#umgebung .map-note{order:1;margin:0 0 6px}#umgebung .lists{order:2}}
+.surround[data-c="sport"] .pt.sport circle{fill:var(--lavender);opacity:1}
+.surround[data-c="taste"] .pt.taste circle{fill:#8E3B5B;opacity:1}
+.tab.taste[aria-selected="true"]{background:var(--sage-deep);border-color:var(--sage-deep)}
+.places li>.nm{min-width:0}
+@media (max-width:900px){#umgebung .tabs,#umgebung .map-note{flex-shrink:0}#umgebung .explore{min-height:0;overflow:hidden}#umgebung .lists{flex:1;min-height:0;overflow-y:auto;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 28px),transparent);padding-bottom:20px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}}
+@media (min-width:901px){#umgebung .explore{max-height:100%;display:flex;flex-direction:column}#umgebung .tabs,#umgebung .map-note{flex-shrink:0}#umgebung .lists{min-height:0;overflow-y:auto}}
+.ph{display:flex;gap:16px;padding:0 10px 6px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--sage-deep);opacity:.8}
+.ph>span:first-child{flex:1}
+.ph .k,.places .km{width:4.4rem;min-width:0;text-align:right}
+.ph .d,.places .dr{width:4.4rem;min-width:0;text-align:right}
+.places .km.here{width:auto}
+@media (max-width:900px){#umgebung .ph{order:1;flex-shrink:0;padding:0 4px 4px}#umgebung .map-note{display:none}#umgebung .ph .k,#umgebung .places .km{width:3.6rem}#umgebung .ph .d,#umgebung .places .dr{width:3.8rem}#umgebung .places .km.here{width:auto}.ph,.places li{gap:10px}}
+@media (max-width:900px){#umgebung .tabs{gap:5px;justify-content:space-between}#umgebung .tab{padding:6px 9px;font-size:.78rem;flex:0 1 auto}}
+@media (max-width:400px){#umgebung .tab{padding:6px 7px;font-size:.72rem}#umgebung .tabs{gap:4px}}
+.map .car{opacity:0;transition:opacity .25s;pointer-events:none;transform:translate(180px,163px)}
+.map .car.go{opacity:1}
+.map .car path{fill:#F2C230;stroke:#8a6a10;stroke-width:.5}.map .car path.win{fill:#fff;opacity:.85}.map .car circle{fill:#2c3128}
+.map .car-b{transform-box:fill-box;transform-origin:center}
+@media (max-width:900px){
+  #umgebung{padding-top:20px;padding-bottom:16px}
+  #umgebung>.wrap{justify-content:center}
+  #umgebung .surround{flex:0 1 auto;min-height:0;grid-template-rows:minmax(190px,calc(100vw * .82)) auto;gap:12px;margin-top:12px}
+  #umgebung .mapfig{margin-inline:0;border-radius:10px;overflow:hidden;box-shadow:0 14px 30px -22px rgba(44,49,40,.55)}
+  #umgebung .map{border-radius:10px}
+  #umgebung .tabs{justify-content:flex-start;gap:6px}
+}
+@media (max-width:900px) and (min-height:800px){#umgebung .places li{padding:9px 4px}#umgebung .surround{gap:16px}}
+@media (max-width:900px) and (max-height:700px){#umgebung .surround{grid-template-rows:minmax(170px,calc(100vw * .66)) auto}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "@id": "https://terredusoleil.fr/#gite",
+  "name": "Gîte de la Calade",
+  "url": "https://terredusoleil.fr/",
+  "description": "Country-style stone holiday home for 4 to 6 guests with a pool, garden and views over the vineyards to the Mediterranean, in Caussiniojouls in the AOC Faugères wine region, Hérault, southern France.",
+  "identifier": "Gîtes de France 34G062",
+  "image": [
+    "https://terredusoleil.fr/img/hero.jpg",
+    "https://terredusoleil.fr/img/haus.jpg",
+    "https://terredusoleil.fr/img/pool2.jpg",
+    "https://terredusoleil.fr/img/wohnen.jpg",
+    "https://terredusoleil.fr/img/kueche.jpg",
+    "https://terredusoleil.fr/img/essen.jpg",
+    "https://terredusoleil.fr/img/zimmer1.jpg",
+    "https://terredusoleil.fr/img/zimmer2.jpg",
+    "https://terredusoleil.fr/img/bad.jpg",
+    "https://terredusoleil.fr/img/terrasse.jpg",
+    "https://terredusoleil.fr/img/g-schaukel.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1 Rue de la Calade",
+    "postalCode": "34600",
+    "addressLocality": "Caussiniojouls",
+    "addressRegion": "Occitanie",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.5506,
+    "longitude": 3.1538
+  },
+  "telephone": "+33627573748",
+  "email": "sibyllenotz@gmail.com",
+  "knowsLanguage": [
+    "de",
+    "fr",
+    "en"
+  ],
+  "checkinTime": "16:00",
+  "checkoutTime": "10:00",
+  "petsAllowed": false,
+  "priceRange": "from €805 per week",
+  "sameAs": [
+    "https://www.gites-de-france.com/fr/occitanie/herault/gite-de-la-calade-34g062",
+    "https://www.instagram.com/gite_de_la_calade/"
+  ],
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Outdoor pool 10 × 5 m, depth 1–2.5 m",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Private garden corner under a linden tree",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Covered pavilion with large table and barbecue",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Sea view from terrace and pool",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Wi-Fi",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Private parking",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Bed linen and towels included",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Final cleaning included",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Cot and high chair on request",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Meals cooked by the host on request (extra cost)",
+      "value": true
+    }
+  ],
+  "containsPlace": {
+    "@type": "Accommodation",
+    "additionalType": "EntirePlace",
+    "floorSize": {
+      "@type": "QuantitativeValue",
+      "value": 88,
+      "unitCode": "MTK"
+    },
+    "numberOfBedrooms": 2,
+    "numberOfBathroomsTotal": 1,
+    "occupancy": {
+      "@type": "QuantitativeValue",
+      "minValue": 1,
+      "maxValue": 6
+    },
+    "bed": [
+      {
+        "@type": "BedDetails",
+        "numberOfBeds": 1,
+        "typeOfBed": "Double bed 160 × 200 cm"
+      },
+      {
+        "@type": "BedDetails",
+        "numberOfBeds": 1,
+        "typeOfBed": "Four-poster bed 180 × 200 cm"
+      },
+      {
+        "@type": "BedDetails",
+        "numberOfBeds": 2,
+        "typeOfBed": "Extra bed (on request)"
+      }
+    ]
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5,
+    "bestRating": 5,
+    "reviewCount": 4
+  }
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="mark" href="#top">GÎTE DE LA CALADE</a>
+    <nav class="main" id="mainnav" aria-label="Hauptnavigation">
+      <a href="#willkommen" data-i18n="nav_welcome">Willkommen</a>
+      <a href="#haus" data-i18n="nav_house">Das Haus</a>
+      <a href="#garten" data-i18n="nav_garden">Garten &amp; Pool</a>
+      <a href="#umgebung" data-i18n="nav_area">Umgebung</a>
+      <a href="#gaeste" data-i18n="nav_reviews">Bewertungen</a>
+      <a href="#praktisch" data-i18n="nav_prac">Praktisches</a>
+      <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+      <a class="btn nav-book book-link" href="https://www.gites-de-france.com/fr/occitanie/herault/gite-de-la-calade-34g062" target="_blank" rel="noopener"><span data-i18n="book_cta">Verfügbarkeit &amp; Buchung</span> →</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Sprache">
+      <button type="button" id="lang-de" data-lang="de" aria-pressed="true">DE</button>
+      <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" id="lang-fr" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+    <a class="btn small book-link head-book" href="https://www.gites-de-france.com/fr/occitanie/herault/gite-de-la-calade-34g062" target="_blank" rel="noopener" data-i18n="book_short">Buchen</a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-controls="mainnav" aria-expanded="false" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div class="hero-photo" role="img" aria-label="Pool mit Blick über die Weinberge"></div>
+      <div class="hero-card">
+        <span class="place">Caussiniojouls · AOC Faugères · Hérault</span>
+        <h1>Gîte de la Calade</h1>
+        <span class="cap" data-i18n="cap">Für 4 bis 6 Personen</span>
+        <p class="lead" data-i18n="lead">Ein Steinhaus im Landhausstil, eingebettet zwischen den Rebfeldern des Weinbaugebiets AOC Faugères. Mit Garten, Pool und Blick über die Weinberge bis zum Meer.</p>
+        <span class="hand" data-i18n="hand_hero">Bienvenue chez nous!</span>
+        <div><a class="btn light book-link" href="https://www.gites-de-france.com/fr/occitanie/herault/gite-de-la-calade-34g062" target="_blank" rel="noopener"><span data-i18n="book_cta">Verfügbarkeit &amp; Buchung</span> →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="willkommen" class="fit">
+    <div class="wrap intro">
+      <div class="text">
+        <span class="hand eyebrow" data-i18n="hand_intro">Herzlich willkommen in unserem kleinen Paradies!</span>
+        <h2 data-i18n="intro_h">Ankommen und durchatmen</h2>
+        <p style="margin-top:18px" data-i18n="intro_p1">Ich bin Sibylle. Über die letzten 20 Jahre haben mein Mann und ich uns hier in Caussiniojouls einen Lebenstraum verwirklicht. Das kleine Dorf liegt nördlich von Béziers, am Rand des Regionalparks Haut-Languedoc. Wann immer wir freie Momente fanden, haben wir an unserem Grundstück gearbeitet. So ist neben unserem Wohnhaus ein wundervolles Gästehaus entstanden, eingerichtet im Landhausstil mit marokkanischen Elementen.</p>
+        <p data-i18n="intro_p2">Wir freuen uns, Sie hier zu empfangen, ob für aktive Sportferien, Kulturferien oder einfach zum Entspannen. Gerne geben wir Ihnen auch Tipps für die Gegend.</p>
+      </div>
+      <div class="welcome-img"><img src="img/haus.jpg" alt="Das Gîte de la Calade mit Garten und Tor"></div>
+    </div>
+  </section>
+
+  <section class="band olive fit" id="haus">
+    <div class="wrap">
+      <div class="headrow">
+        <div><span class="hand eyebrow" data-i18n="hand_house">88 m² zum Wohlfühlen</span><h2 data-i18n="house_h">Das Haus</h2></div>
+        <p data-i18n="house_p">Unten wohnen, kochen und essen, oben zwei große Schlafzimmer unter den Holzbalken.</p>
+      </div>
+      <div class="slides house-sl">
+        <div class="track rooms" tabindex="0" aria-roledescription="Bildergalerie">
+          <article class="room"><div class="room-img"><img src="img/wohnen.jpg" alt="Wohnzimmer mit Steinwand und Sofas" loading="lazy"></div><div class="room-txt"><span class="floorline" data-i18n="ground">Erdgeschoss</span><h3 data-i18n="r_living">Wohnzimmer</h3><p data-i18n="r_living_p">Gemütliche Sofas vor der alten Steinwand, dazu ein Beamer mit Filmen für die Abende.</p></div></article>
+          <article class="room"><div class="room-img p"><img src="img/kueche.jpg" alt="Grüne Küche mit Blumentapete" loading="lazy"></div><div class="room-txt"><span class="floorline" data-i18n="ground">Erdgeschoss</span><h3 data-i18n="r_kitchen">Küche</h3><p data-i18n="r_kitchen_p">Offene Küche mit Backofen, zwei Kochplatten, Wasserkocher, Toaster und italienischer Kaffeekanne.</p></div></article>
+          <article class="room"><div class="room-img p"><img src="img/essen.jpg" alt="Essecke mit Holztisch und offener Tür zum Innenhof" loading="lazy"></div><div class="room-txt"><span class="floorline" data-i18n="ground">Erdgeschoss</span><h3 data-i18n="r_dining">Essecke</h3><p data-i18n="r_dining_p">Gleich neben der Küche lädt eine gemütliche Sitzecke mit Holztisch für vier zum Essen ein.</p></div></article>
+          <article class="room"><div class="room-img p"><img src="img/bad.jpg" alt="Duschbad in warmen Gelbtönen" loading="lazy"></div><div class="room-txt"><span class="floorline" data-i18n="ground">Erdgeschoss</span><h3 data-i18n="r_bath">Duschbad</h3><p data-i18n="r_bath_p">Bad mit offener Dusche, Waschbecken und WC.</p></div></article>
+          <article class="room"><div class="room-img p"><img src="img/treppe-innen.jpg" alt="Treppe vom Eingang ins Obergeschoss" loading="lazy"></div><div class="room-txt"><span class="floorline" data-i18n="ground">Erdgeschoss</span><h3 data-i18n="r_stairs">Aufgang zum Obergeschoss</h3><p data-i18n="r_stairs_p">Vom Eingang führt die Treppe hinauf zu den beiden Schlafzimmern.</p></div></article>
+          <article class="room"><div class="room-img"><img src="img/zimmer1.jpg" alt="Schlafzimmer mit geschnitztem Kopfteil" loading="lazy"></div><div class="room-txt"><span class="floorline" data-i18n="upper">Obergeschoss</span><h3 data-i18n="r_room1">Schlafzimmer 1</h3><p data-i18n="r_room1_p">20 m², Doppelbett 160 × 200 cm, mit geschnitztem Kopfteil und gemütlicher Leseecke.</p></div></article>
+          <article class="room"><div class="room-img p"><img src="img/zimmer2.jpg" alt="Schlafzimmer mit Himmelbett" loading="lazy"></div><div class="room-txt"><span class="floorline" data-i18n="upper">Obergeschoss</span><h3 data-i18n="r_room2">Schlafzimmer 2</h3><p data-i18n="r_room2_p">20 m², Himmelbett 180 × 200 cm und ein bequemer Sessel zum Schmökern.</p></div></article>
+        </div>
+        <div class="sl-nav"><button type="button" class="sl-btn prev" aria-label="Vorheriges Bild">←</button><div class="dots"></div><button type="button" class="sl-btn next" aria-label="Nächstes Bild">→</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="garten" class="fit">
+    <div class="wrap">
+      <div class="headrow">
+        <div><span class="hand eyebrow" data-i18n="hand_garden">Draußen ist das zweite Wohnzimmer</span><h2 data-i18n="garden_h">Garten &amp; Pool</h2></div>
+        <p data-i18n="garden_p">Vor dem Gästehaus bieten wir unseren Gästen einen lauschigen Platz unter der Linde zur privaten Nutzung. Ein runder Tisch mit Stühlen lädt zum Zusammensitzen ein, und auf der Hollywoodschaukel unter dem großen Haselstrauch lässt es sich wunderbar entspannen. Der große Tisch im Pavillon auf der Terrasse mit Grill sowie der Pool mit gemütlicher Sitzgruppe stehen zur freien Nutzung. Von der Terrasse und dem Pool reicht der Blick bis zum Mittelmeer.</p>
+      </div>
+      <div class="slides" id="slides" aria-roledescription="Bildergalerie">
+        <div class="track" id="track" tabindex="0">
+          <img src="img/pool2.jpg" alt="Pool mit Liegen und Rattansesseln" loading="lazy">
+          <img src="img/g-schaukel.jpg" alt="Blick von der Hollywoodschaukel auf den runden Tisch unter der Linde" loading="lazy">
+          <img src="img/terrasse.jpg" alt="Terrasse mit Blick auf den Pool" loading="lazy">
+          <img src="img/b-passionsblume.jpg" alt="Passionsblume im Garten" loading="lazy">
+          <img src="img/g-tisch-linde.jpg" alt="Runder Tisch mit Korbsesseln unter der Linde" loading="lazy">
+          <img src="img/b-salbei.jpg" alt="Blühender Salbei" loading="lazy">
+          <img src="img/abend.jpg" alt="Gedeckter Tisch auf der überdachten Terrasse" loading="lazy">
+          <img src="img/b-brandkraut.jpg" alt="Brandkraut im Garten" loading="lazy">
+          <img src="img/g-hof.jpg" alt="Hof mit Bäumen vor dem Haus" loading="lazy">
+          <img src="img/treppe.jpg" alt="Steintreppe zum Haus" loading="lazy">
+          <img src="img/fruehstueck.jpg" alt="Frühstück auf der Terrasse" loading="lazy">
+          <img src="img/b-salbei-pink.jpg" alt="Pinker Salbei" loading="lazy">
+          <img src="img/g-tor.jpg" alt="Treppe mit Laterne und Gartentor" loading="lazy">
+          <img src="img/lavendel.jpg" alt="Lavendel im Garten" loading="lazy">
+        </div>
+        <button type="button" class="sl-btn prev" id="sl-prev" aria-label="Vorheriges Bild">←</button>
+        <button type="button" class="sl-btn next" id="sl-next" aria-label="Nächstes Bild">→</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band fit" id="umgebung">
+    <div class="wrap">
+      <div class="headrow">
+        <div><span class="hand eyebrow" data-i18n="hand_area">Raus in die Natur</span><h2 data-i18n="area_h">Die Umgebung</h2></div>
+        <p data-i18n="area_p">Zwischen Weinbergen, Flüssen und Meer: Städte, Strände und Museen sind in kurzer Fahrt erreichbar, Wanderwege beginnen direkt an der Haustür.</p>
+      </div>
+      <div class="surround" id="surround" data-c="city">
+        <figure class="mapfig"><svg class="map" viewBox="0 0 500 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Karte der Ausflugsziele rund um Caussiniojouls"><defs><clipPath id="mclip"><rect width="500" height="340" rx="6"/></clipPath></defs><g clip-path="url(#mclip)"><rect class="land" x="-500" y="-500" width="1500" height="1340"/><path class="sea" d="M-500 900 L-500 380 L0 330 L180 312 L228 302 L272 288 L300 278 L352 234 L400 192 L428 172 L500 148 L1000 -19 L1000 900 Z"/><text class="sea-t" x="390" y="300" text-anchor="middle">Méditerranée</text><circle class="ring" cx="180" cy="160" r="80"/><circle class="ring" cx="180" cy="160" r="160"/><text class="ring-t" x="180" y="74" text-anchor="middle">20 km</text><text class="ring-t" x="68" y="276" text-anchor="middle">40 km</text><g class="pt city" data-p="beziers"><circle cx="200" cy="252" r="5"/><text x="212" y="257" text-anchor="start">Béziers</text></g><g class="pt city" data-p="pezenas"><circle cx="267" cy="201" r="5"/><text x="279" y="206" text-anchor="start">Pézenas</text></g><g class="pt city" data-p="sete"><circle cx="354" cy="226" r="5"/><text x="366" y="231" text-anchor="start">Sète</text></g><g class="pt sport" data-p="orb"><circle cx="126" cy="182" r="5"/><text x="114" y="187" text-anchor="end">Orb</text></g><g class="pt water" data-p="salagou"><circle cx="246" cy="118" r="5"/><text x="258" y="123" text-anchor="start">Lac du Salagou</text></g><g class="pt water" data-p="valras"><circle cx="224" cy="294" r="5"/><text x="212" y="299" text-anchor="end">Valras-Plage</text></g><g class="pt water" data-p="serignan"><circle cx="237" cy="288" r="5"/><text x="249" y="293" text-anchor="start">Sérignan Plage</text></g><g class="pt water" data-p="agde"><circle cx="274" cy="278" r="5"/><text x="286" y="283" text-anchor="start">Le Grau d'Agde</text></g><g class="pt art" data-p="lodeve"><circle cx="233" cy="80" r="5"/><text x="245" y="85" text-anchor="start">Musée de Lodève</text></g><g class="pt art" data-p="mrac"><circle cx="220" cy="280" r="5"/><text x="208" y="285" text-anchor="end">MRAC Sérignan</text></g><g class="pt art" data-p="fabre"><circle cx="414" cy="133" r="5"/><text x="414" y="119" text-anchor="middle">Musée Fabre</text></g><g class="pt city" data-p="carcassonne"><circle cx="10" cy="262" r="5"/><text x="22" y="267" text-anchor="start">← Carcassonne</text></g><g class="pt art" data-p="m_beziers"><circle cx="200" cy="252" r="5"/><text x="212" y="257" text-anchor="start">Béziers</text></g><g class="car" aria-hidden="true"><g class="car-b" style="scale:1.3"><path d="M-8 1 L-8 -2 Q-8 -4 -6 -4 L-3 -4 L-1 -7 L4 -7 L6 -4 L7 -4 Q9 -4 9 -2 L9 1 Z"/><path class="win" d="M-1.6 -4.6 L-0.4 -6.2 L1.8 -6.2 L1.8 -4.6 Z M2.8 -4.6 L2.8 -6.2 L3.8 -6.2 L5 -4.6 Z"/><circle cx="-4.5" cy="1.5" r="2"/><circle cx="5" cy="1.5" r="2"/></g></g><g class="home" data-p="home" transform="translate(180 160)"><circle class="halo" r="22"/><circle r="13"/><path d="M-6 3 L-6 -2 L0 -7 L6 -2 L6 3 Z"/></g><text class="home-t" x="180" y="131" text-anchor="middle">Gîte de la Calade</text></g></svg></figure>
+        <div class="explore">
+          <div class="tabs" role="tablist"><button type="button" role="tab" class="tab city" data-c="city" aria-selected="true" data-i18n="cat_city">Städte</button><button type="button" role="tab" class="tab water" data-c="water" aria-selected="false" data-i18n="cat_water">Natur</button><button type="button" role="tab" class="tab sport" data-c="sport" aria-selected="false" data-i18n="cat_sport">Sport</button><button type="button" role="tab" class="tab art" data-c="art" aria-selected="false" data-i18n="cat_art">Kunst &amp; Genuss</button></div>
+          <div class="ph" aria-hidden="true"><span></span><span class="k" data-i18n="ph_km">Distanz</span><span class="d" data-i18n="ph_dr">Fahrzeit</span></div><div class="lists"><ul class="places" data-c="city"><li tabindex="0" data-p="beziers"><span class="nm">Béziers</span><span class="km">23 km</span><span class="dr">35 min</span></li><li tabindex="0" data-p="pezenas"><span class="nm">Pézenas</span><span class="km">24 km</span><span class="dr">35 min</span></li><li tabindex="0" data-p="sete"><span class="nm">Sète</span><span class="km">46 km</span><span class="dr">55 min</span></li><li tabindex="0" data-p="carcassonne"><span class="nm">Carcassonne</span><span class="km">80 km</span><span class="dr">1 h 20</span></li></ul><ul class="places" data-c="water" hidden><li tabindex="0" data-p="salagou"><span class="nm">Lac du Salagou</span><span class="km">20 km</span><span class="dr">40 min</span></li><li tabindex="0" data-p="valras"><span class="nm">Valras-Plage</span><span class="km">35 km</span><span class="dr">50 min</span></li><li tabindex="0" data-p="serignan"><span class="nm">Sérignan Plage</span><span class="km">35 km</span><span class="dr">50 min</span></li><li tabindex="0" data-p="agde"><span class="nm">Le Grau d'Agde</span><span class="km">38 km</span><span class="dr">50 min</span></li></ul><ul class="places" data-c="sport" hidden><li tabindex="0" data-p="home"><span class="nm" data-i18n="s_bike">Voie Verte Radweg</span><span class="km here" data-i18n="near">ab Haustür</span></li><li tabindex="0" data-p="home"><span class="nm" data-i18n="s_run">Wandern und Joggen</span><span class="km here" data-i18n="onsite2">ab Haustür</span></li><li tabindex="0" data-p="home"><span class="nm">Tennis</span><span class="km">5 km</span><span class="dr">10 min</span></li><li tabindex="0" data-p="orb"><span class="nm" data-i18n="w_orb">Kanufahrten auf dem Orb</span><span class="km">15 km</span><span class="dr">30 min</span></li></ul><ul class="places" data-c="art" hidden><li tabindex="0" data-p="home"><span class="nm" data-i18n="t_chenaie">Weingut Château Chênaie, Weinprobe</span><span class="km here" data-i18n="t_village">im Dorf</span></li><li tabindex="0" data-p="m_beziers"><span class="nm" data-i18n="t_mbez">Wochenmarkt Béziers</span><span class="km">23 km</span><span class="dr">35 min</span></li><li tabindex="0" data-p="lodeve"><span class="nm">Musée de Lodève</span><span class="km">24 km</span><span class="dr">45 min</span></li><li tabindex="0" data-p="mrac"><span class="nm" data-i18n="a_mrac">MRAC Sérignan</span><span class="km">32 km</span><span class="dr">45 min</span></li><li tabindex="0" data-p="fabre"><span class="nm">Musée Fabre, Montpellier</span><span class="km">59 km</span><span class="dr">1 h 10</span></li></ul></div>
+          <p class="map-note" data-i18n="map_note">Fahrzeit mit dem Auto, ungefähr</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="gaeste">
+    <div class="wrap">
+      <h2 data-i18n="rev_h">Was unsere Gäste sagen</h2>
+      <div class="score"><span class="stars" aria-label="5/5">★★★★★</span><span data-i18n="rev_score">5/5 aus 4 Bewertungen auf Gîtes de France</span></div>
+      <div class="rgrid">
+        <figure class="rv"><span class="stars" aria-hidden="true">★★★★★</span><blockquote data-i18n="rv1">Ein wundervoller Aufenthalt in einer traumhaften Oase der Ruhe, geschmackvoll eingerichtet und gepflegt. Wir haben uns vom ersten Moment an wie zu Hause gefühlt.</blockquote><cite>Walid · 09/2026</cite></figure>
+        <figure class="rv"><span class="stars" aria-hidden="true">★★★★★</span><blockquote data-i18n="rv2">Sibylle war eine fantastische Gastgeberin, freundlich und hilfsbereit. Das Gîte ist sauber, entspricht ganz der Beschreibung und ist ein wahres Juwel.</blockquote><cite>David · 09/2026</cite></figure>
+        <figure class="rv"><span class="stars" aria-hidden="true">★★★★★</span><blockquote data-i18n="rv3">Liebevoll eingerichtet und hervorragend ausgestattet, es fehlt an nichts. Der Blick vom Pool über die Weinberge bis zum Meer: ein Anblick, den wir jeden Tag aufs Neue genossen haben.</blockquote><cite>Regina &amp; Hartmut · 06/2026</cite></figure>
+        <figure class="rv"><span class="stars" aria-hidden="true">★★★★★</span><blockquote data-i18n="rv4">Ein Ort zum Entspannen und zum Wiederkommen. Der Garten mit Pool fühlte sich wie eine Erweiterung des Hauses an. Der Abschied fiel uns schwer.</blockquote><cite>Sape · 04/2026</cite></figure>
+      </div>
+      <p class="rev-more"><a class="btn light" href="https://www.gites-de-france.com/fr/occitanie/herault/gite-de-la-calade-34g062" target="_blank" rel="noopener"><span data-i18n="rev_all">Alle Bewertungen auf Gîtes de France</span> →</a><a class="btn light" href="https://maps.app.goo.gl/nPZTkfhxJotBXxeQ9" target="_blank" rel="noopener"><span data-i18n="rev_google">Bewertungen auf Google</span> →</a></p>
+    </div>
+  </section>
+
+  <section id="praktisch">
+    <div class="wrap">
+      <span class="hand eyebrow" data-i18n="hand_prac">Gut zu wissen</span>
+      <h2 data-i18n="prac_h">Praktisches</h2>
+      <div class="prac">
+        <div><h3 data-i18n="p_arr">An- &amp; Abreise</h3><ul><li data-i18n="p_arr1">Anreise ab 16:00 Uhr</li><li data-i18n="p_arr2">Abreise bis 10:00 Uhr</li><li data-i18n="p_arr3">Eigener Parkplatz vor dem Haus</li></ul></div>
+        <div><h3 data-i18n="p_inc">Inklusive</h3><ul><li data-i18n="p_inc1">Bettwäsche, Handtücher, Tischwäsche</li><li data-i18n="p_inc2">Strom, Heizung, WLAN</li><li data-i18n="p_inc3">Endreinigung</li></ul></div>
+        <div><h3 data-i18n="p_note">Hinweise</h3><ul><li data-i18n="p_guests">Für 4 bis 6 Personen (6 Personen auf Anfrage)</li><li data-i18n="p_note1">Haustiere sind leider nicht erlaubt</li><li data-i18n="p_note2">Kaution 200 €</li><li data-i18n="p_note3">Sibylle spricht Deutsch, Französisch und Englisch</li><li data-i18n="p_note5">Auf Anfrage: zwei Zustellbetten für bis zu 6 Personen, Babybett und Hochstuhl</li><li data-i18n="p_note4">Auf Wunsch kocht Sibylle für Sie: Frühstück, Mittag- oder Abendessen (auf Anfrage, gegen Aufpreis)</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="buchen">
+    <div class="wrap">
+      <span class="hand" style="color:#fff" data-i18n="hand_book">À bientôt!</span>
+      <h2 data-i18n="book_h">Ihren Aufenthalt buchen</h2>
+      <p data-i18n="book_p">Freie Termine, Preise und die sichere Buchung finden Sie auf der Seite von Gîtes de France.</p>
+      <span class="price" data-i18n="book_price">ab 805 € pro Woche</span>
+      <a class="btn light book-link" href="https://www.gites-de-france.com/fr/occitanie/herault/gite-de-la-calade-34g062" target="_blank" rel="noopener"><span data-i18n="book_cta2">Zu Gîtes de France</span> →</a>
+      <span class="gdf"><img src="img/gites-de-france.png" alt="Gîtes de France"><span data-i18n="gdf_label">Anerkannt von Gîtes de France · Ref. 34G062</span></span>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <div class="wrap contact">
+      <div>
+        <div class="host">
+          <img src="img/sibylle.jpg" alt="Sibylle, Gastgeberin des Gîte de la Calade" loading="lazy">
+          <div><span class="hand" data-i18n="hand_host">Ihre Gastgeberin</span><h2 data-i18n="host_h">Sibylle</h2></div>
+        </div>
+        <p style="margin-top:18px;max-width:52ch" data-i18n="host_p">Fragen zum Haus, zur Anreise oder zu Ausflügen? Schreiben Sie Sibylle oder rufen Sie an, sie hilft gern.</p>
+      </div>
+      <ul class="clist">
+        <li><span data-i18n="c_phone">Telefon</span><div>CH +41 79 728 36 34<br>FR +33 6 27 57 37 48</div></li>
+        <li><span>E-Mail</span><a href="mailto:sibyllenotz@gmail.com">sibyllenotz@gmail.com</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/gite_de_la_calade/" target="_blank" rel="noopener">@gite_de_la_calade</a></li>
+        <li><span data-i18n="c_addr">Adresse</span><div>1 Rue de la Calade<br>34600 Caussiniojouls, France<br><a href="https://www.openstreetmap.org/?mlat=43.5506&amp;mlon=3.1538#map=14/43.5506/3.1538" target="_blank" rel="noopener" data-i18n="c_map">Auf der Karte ansehen</a></div></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="mark">GÎTE DE LA CALADE</span>
+    <span data-i18n="foot">Ferienhaus in Caussiniojouls, Hérault, Okzitanien</span>
+    <a class="legal" href="mentions-legales.html" data-i18n="legal">Impressum &amp; Datenschutz</a>
+  </div>
+</footer>
+
+<script>
+const T={
+en:{cat_city:"Towns",cat_taste:"Food & wine",t_mbez:"Béziers market",cat_water:"Nature",cat_art:"Art & food",cat_sport:"Sport",map_note:"Driving time by car, approximate",ph_km:"Distance",ph_dr:"By car",t_village:"in the village",t_chenaie:"Château Chênaie winery, tastings",w_orb:"Canoeing on the Orb",a_mrac:"MRAC Sérignan (contemporary art)",near:"from the door",s_bike:"Voie Verte cycle path",s_run:"Hiking and jogging",onsite2:"from the door",rev_all:"All reviews on Gîtes de France",rev_google:"Reviews on Google",nav_welcome:"Welcome",nav_house:"The house",nav_garden:"Garden & pool",nav_area:"Surroundings",nav_reviews:"Reviews",nav_prac:"Good to know",nav_contact:"Contact",book_short:"Book",
+cap:"For 4 to 6 guests",lead:"A country-style stone house nestled among the vines of the AOC Faugères wine region. With a garden, a pool and views over the vineyards all the way to the sea.",hand_hero:"Bienvenue chez nous!",book_cta:"Availability & booking",
+f_guests:"guests",f_rooms:"bedrooms",f_pool:"m pool",f_rating:"guest rating",hand_intro:"Welcome to our little paradise!",intro_h:"Arrive and breathe",
+intro_p1:"I'm Sibylle. Over the last 20 years my husband and I have made a lifelong dream come true here in Caussiniojouls, a small village north of Béziers on the edge of the Haut-Languedoc nature park. Whenever we found a free moment, we worked on our land, and so a wonderful guest house has grown up next to our own home, furnished in country style with Moroccan touches.",
+intro_p2:"We look forward to welcoming you, whether for an active sports holiday, a cultural trip or simply to relax. We are always happy to share tips for the area.",
+hand_house:"88 m² to feel at home",house_h:"The house",house_p:"Living, cooking and dining downstairs, two large bedrooms under the wooden beams upstairs.",
+ground:"Ground floor",upper:"Upstairs",extras:"On request",r_living:"Living room",r_living_p:"Comfy sofas in front of the old stone wall, plus a projector with films for the evenings.",
+r_kitchen:"Kitchen",r_dining:"Dining corner",r_dining_p:"Right next to the kitchen, a cosy dining corner with a wooden table for four invites you to sit down for meals.",r_stairs:"Stairs to the upper floor",r_stairs_p:"From the entrance, the stairs lead up to the two bedrooms.",r_kitchen_p:"Open kitchen with oven, two hobs, kettle, toaster and Italian coffee maker.",r_bath:"Shower room",r_bath_p:"Bathroom with walk-in shower, washbasin and WC.",
+r_room1:"Bedroom 1",r_room1_p:"20 m², double bed 160 × 200 cm, with a carved headboard and a cosy reading corner.",r_room2:"Bedroom 2",r_room2_p:"20 m², four-poster bed 180 × 200 cm and a comfy armchair to curl up with a book.",
+r_extra:"For families",r_extra_p:"Two extra beds for up to 6 guests, plus a cot and a high chair.",
+hand_garden:"Outside is the second living room",garden_h:"Garden & pool",garden_p:"In front of the guest house we offer our guests a secluded spot under the linden tree for their private use. A round table with chairs invites you to sit together, and the swing seat under the large hazel is a wonderful place to relax. The large table in the pavilion on the terrace, with barbecue, and the pool with its comfortable seating area are free to use. From the terrace and the pool the view reaches all the way to the Mediterranean.",hand_cook:"Bon appétit!",cook_h:"Sibylle cooks for you on request",cook_p:"Breakfast, lunch or dinner: Sibylle is happy to cook for her guests. On request and at extra cost.",
+pn_size:"pool",pn_depth:"water depth",pn_sea:"to the Mediterranean",hand_area:"Out into nature",area_h:"Surroundings",
+area_p:"Between vineyards, rivers and the sea: towns, beaches and museums are a short drive away, and walking trails start right at the front door.",
+onsite:"on site",d_hike:"Walking and long-distance trails",d_food:"Restaurant and vineyard",d_forest:"Forest",d_shop:"Shops, tennis",d_ride:"Horse riding, doctor",d_town:"Bédarieux station, cinema, museums",d_beach:"Mediterranean beaches",d_air:"Béziers Cap d'Agde airport",
+rev_h:"What our guests say",rev_score:"5/5 from 4 reviews on Gîtes de France",
+rv1:"A wonderful stay in a dreamy oasis of calm, tastefully furnished and well kept. We felt at home from the very first moment.",
+rv2:"Sibylle was a fantastic host, friendly and helpful. The gîte is clean, exactly as described and a real gem.",
+rv3:"Lovingly furnished and very well equipped, nothing is missing. The view from the pool over the vineyards to the sea was a sight we enjoyed anew every day.",
+rv4:"A place to relax and to come back to. The garden with the pool felt like an extension of the house. Leaving was hard.",
+hand_prac:"Good to know",prac_h:"Practical info",p_arr:"Arrival & departure",p_arr1:"Check-in from 4 pm",p_arr2:"Check-out by 10 am",p_arr3:"Private parking in front of the house",
+p_inc:"Included",p_inc1:"Bed linen, towels, table linen",p_inc2:"Electricity, heating, Wi-Fi",p_inc3:"Final cleaning",p_note:"Please note",p_guests:"For 4 to 6 guests (6 on request)",p_note1:"Sorry, no pets",p_note2:"Deposit €200",p_note3:"Sibylle speaks German, French and English",p_note5:"On request: two extra beds for up to 6 guests, a cot and a high chair",p_note4:"On request Sibylle cooks for you: breakfast, lunch or dinner (at extra cost)",
+hand_book:"À bientôt!",book_h:"Book your stay",book_p:"Available dates, prices and secure booking are on the Gîtes de France website.",book_price:"from €805 per week",book_cta2:"Go to Gîtes de France",gdf_label:"Approved by Gîtes de France · Ref. 34G062",
+hand_host:"Your host",host_h:"Sibylle",host_p:"Questions about the house, getting here or day trips? Write to Sibylle or give her a call, she's happy to help.",c_phone:"Phone",c_addr:"Address",c_map:"View on the map",foot:"Holiday home in Caussiniojouls, Hérault, Occitanie",legal:"Legal notice &amp; privacy"},
+fr:{cat_city:"Villes",cat_taste:"Saveurs",t_mbez:"Marché de Béziers",cat_water:"Nature",cat_art:"Art et saveurs",cat_sport:"Sport",map_note:"Temps de trajet en voiture, approximatif",ph_km:"Distance",ph_dr:"En voiture",t_village:"au village",t_chenaie:"Château Chênaie, dégustation",w_orb:"Canoë sur l'Orb",a_mrac:"MRAC Sérignan (art contemporain)",near:"depuis la porte",s_bike:"Voie Verte, piste cyclable",s_run:"Randonnée et jogging",onsite2:"depuis la porte",rev_all:"Tous les avis sur Gîtes de France",rev_google:"Avis Google",nav_welcome:"Bienvenue",nav_house:"La maison",nav_garden:"Jardin & piscine",nav_area:"Alentours",nav_reviews:"Avis",nav_prac:"Infos pratiques",nav_contact:"Contact",book_short:"Réserver",
+cap:"Pour 4 à 6 personnes",lead:"Une maison de campagne nichée entre les vignes de l'appellation AOC Faugères. Avec jardin, piscine et vue sur la plaine de Béziers jusqu'à la mer.",hand_hero:"Bienvenue chez nous !",book_cta:"Disponibilités & réservation",
+f_guests:"personnes",f_rooms:"chambres",f_pool:"m de piscine",f_rating:"avis des hôtes",hand_intro:"Bienvenue dans notre petit paradis !",intro_h:"Arriver et prendre le temps de souffler",
+intro_p1:"Je m’appelle Sibylle. Au cours des vingt dernières années, mon mari et moi avons réalisé ici, à Caussiniojouls, le rêve de toute une vie. Ce petit village est situé au nord de Béziers, à la limite du Parc naturel régional du Haut-Languedoc. Chaque fois que nous avions un peu de temps libre, nous travaillions à l’aménagement de notre propriété. C’est ainsi qu’à côté de notre maison principale, nous avons créé une magnifique maison d’hôtes, aménagée dans un style maison de campagne, agrémenté de touches marocaines.",
+intro_p2:"Nous sommes ravis de vous accueillir chez nous, que ce soit pour des vacances sportives, des séjours culturels ou tout simplement pour vous détendre et vous ressourcer. Nous nous ferons également un plaisir de vous donner des conseils et de vous faire découvrir les richesses de notre région.",
+hand_house:"88 m² pour se sentir bien",house_h:"La maison",house_p:"Au rez-de-chaussée, le séjour, la cuisine et la salle d'eau ; à l'étage, deux grandes chambres sous les poutres.",
+ground:"Rez-de-chaussée",upper:"Étage",extras:"Sur demande",r_living:"Séjour",r_living_p:"Canapés confortables devant le vieux mur en pierre et un vidéoprojecteur avec des films pour les soirées.",
+r_kitchen:"Cuisine",r_dining:"Coin repas",r_dining_p:"Juste à côté de la cuisine, un coin repas chaleureux avec une table en bois pour quatre vous invite à passer à table.",r_stairs:"Accès à l'étage",r_stairs_p:"Depuis l'entrée, l'escalier mène aux deux chambres à l'étage.",r_kitchen_p:"Cuisine ouverte avec four, deux plaques, bouilloire, grille-pain et cafetière italienne.",r_bath:"Salle d'eau",r_bath_p:"Salle d'eau avec douche à l'italienne, lavabo et WC.",
+r_room1:"Chambre 1",r_room1_p:"20 m², lit 160 × 200 cm, tête de lit sculptée et coin lecture douillet.",r_room2:"Chambre 2",r_room2_p:"20 m², lit à baldaquin 180 × 200 cm et un fauteuil confortable pour bouquiner.",
+r_extra:"Pour les familles",r_extra_p:"Deux lits d'appoint pour accueillir jusqu'à 6 personnes, un lit parapluie et une chaise haute.",
+hand_garden:"un salon à ciel ouvert",garden_h:"Jardin & piscine",garden_p:"Devant la maison d’hôtes, nos visiteurs profitent d’un agréable espace ombragé, installé sous le tilleul et réservé à leur usage. Une jolie table ronde et quelques chaises invitent à partager un moment convivial, tandis que la balancelle, nichée sous le grand noisetier, est une véritable invitation à la détente. Sur la terrasse, la grande table du pavillon et son barbecue sont également à votre disposition pour savourer de bons moments en plein air. Vous pourrez profiter librement de la piscine et de son confortable salon de jardin, propices au farniente et aux plaisirs des belles journées ensoleillées. Depuis la terrasse comme depuis la piscine, laissez-vous séduire par une vue qui s’étend jusqu’à la Méditerranée.",hand_cook:"Bon appétit !",cook_h:"Sibylle cuisine pour vous sur demande",cook_p:"Petit-déjeuner, déjeuner ou dîner : Sibylle aime cuisiner pour ses hôtes. Sur demande et avec supplément.",
+pn_size:"piscine",pn_depth:"profondeur",pn_sea:"jusqu'à la Méditerranée",hand_area:"En pleine nature",area_h:"Les alentours",
+area_p:"Entre vignes, rivières et mer : villes, plages et musées sont à quelques kilomètres, et les sentiers partent de la porte.",
+onsite:"sur place",d_hike:"Sentiers de randonnée et GR",d_food:"Restaurant et vignoble",d_forest:"Forêt",d_shop:"Commerces, tennis",d_ride:"Équitation, médecin",d_town:"Gare de Bédarieux, cinéma, musées",d_beach:"Plages de la Méditerranée",d_air:"Aéroport Béziers Cap d'Agde",
+rev_h:"L'avis de nos hôtes",rev_score:"5/5 sur 4 avis Gîtes de France",
+rv1:"Un séjour merveilleux dans une oasis de calme, décorée avec goût et bien entretenue. Nous nous sommes sentis chez nous dès le premier instant.",
+rv2:"Sibylle a été une hôtesse fantastique, aimable et serviable. Le gîte est propre, conforme à la description, un vrai bijou.",
+rv3:"Décoré avec amour et parfaitement équipé, il ne manque rien. La vue depuis la piscine sur les vignes jusqu'à la mer : un spectacle dont nous avons profité chaque jour.",
+rv4:"Un lieu pour se détendre et où l'on revient. Le jardin avec la piscine était comme un prolongement de la maison. Le départ a été difficile.",
+hand_prac:"Bon à savoir",prac_h:"Infos pratiques",p_arr:"Arrivée & départ",p_arr1:"Arrivée à partir de 16 h",p_arr2:"Départ avant 10 h",p_arr3:"Place de parking devant la maison",
+p_inc:"Inclus",p_inc1:"Linge de lit, serviettes, linge de table",p_inc2:"Électricité, chauffage, Wi-Fi",p_inc3:"Ménage de fin de séjour",p_note:"À noter",p_guests:"Pour 4 à 6 personnes (6 sur demande)",p_note1:"Animaux non admis",p_note2:"Caution 200 €",p_note3:"Sibylle parle français, allemand et anglais",p_note5:"Sur demande : deux lits d'appoint pour accueillir jusqu'à 6 personnes, un lit parapluie et une chaise haute",p_note4:"Sur demande, Sibylle cuisine pour vous : petit-déjeuner, déjeuner ou dîner (avec supplément)",
+hand_book:"À bientôt !",book_h:"Réserver votre séjour",book_p:"Disponibilités, tarifs et réservation sécurisée sur le site Gîtes de France.",book_price:"à partir de 805 € la semaine",book_cta2:"Vers Gîtes de France",gdf_label:"Labellisé Gîtes de France · Réf. 34G062",
+hand_host:"Votre hôte",host_h:"Sibylle",host_p:"Une question sur la maison, l'accès ou les excursions ? Écrivez à Sibylle ou appelez-la, elle vous aidera volontiers.",c_phone:"Téléphone",c_addr:"Adresse",c_map:"Voir sur la carte",foot:"Gîte à Caussiniojouls, Hérault, Occitanie",legal:"Mentions légales &amp; confidentialité"}
+};
+const nodes=[...document.querySelectorAll("[data-i18n]")];
+nodes.forEach(n=>n.dataset.de=n.innerHTML);
+function setLang(l){
+  nodes.forEach(n=>{const k=n.dataset.i18n;n.innerHTML=l==="de"?n.dataset.de:(T[l][k]??n.dataset.de);});
+  document.documentElement.lang=l;
+  const M={de:["Gîte de la Calade · Ferienhaus mit Pool in Caussiniojouls, Hérault","Ferienhaus für 4 bis 6 Personen mit Pool und Blick bis zum Meer, in Caussiniojouls im Weinbaugebiet AOC Faugères, Hérault, Südfrankreich."],
+    en:["Gîte de la Calade · Holiday home with pool in Caussiniojouls, Hérault","Country-style holiday home for 4 to 6 guests with a pool and views to the sea, in Caussiniojouls in the AOC Faugères wine region, Hérault, southern France."],
+    fr:["Gîte de la Calade · Gîte avec piscine à Caussiniojouls, Hérault","Maison de campagne pour 4 à 6 personnes avec piscine et vue jusqu'à la mer, à Caussiniojouls, au cœur de l'AOC Faugères, Hérault."]};
+  if(M[l]){document.title=M[l][0];const d=document.querySelector('meta[name="description"]');if(d)d.content=M[l][1];}
+  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+  try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+let start="de";
+try{start=localStorage.getItem("lang")||""}catch(e){start=""}
+if(!start){const n=(navigator.language||"de").slice(0,2);start=["de","en","fr"].includes(n)?n:"en"}
+setLang(start);
+const tr=document.getElementById('track');
+if(tr){const step=d=>{const w=tr.clientWidth*0.8;const end=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4;
+ if(d>0&&end)tr.scrollTo({left:0,behavior:'smooth'});else if(d<0&&tr.scrollLeft<4)tr.scrollTo({left:tr.scrollWidth,behavior:'smooth'});else tr.scrollBy({left:d*w,behavior:'smooth'});};
+ document.getElementById('sl-prev').addEventListener('click',()=>step(-1));
+ document.getElementById('sl-next').addEventListener('click',()=>step(1));
+ tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});}
+const sur=document.getElementById('surround');
+if(sur){const svgM=sur.querySelector('.map'),gM=svgM&&svgM.querySelector('g[clip-path]'),mq=matchMedia('(max-width:900px)');
+ const fitMap=()=>{if(!svgM)return;svgM.setAttribute('preserveAspectRatio',mq.matches?'xMidYMid meet':'xMidYMid slice');if(gM){if(mq.matches)gM.removeAttribute('clip-path');else gM.setAttribute('clip-path','url(#mclip)')}};
+ fitMap();mq.addEventListener?mq.addEventListener('change',fitMap):mq.addListener(fitMap);
+ const pts=[...sur.querySelectorAll('.map [data-p]')];
+ const car=sur.querySelector('.car'),carB=car&&car.querySelector('.car-b'),calm=matchMedia('(prefers-reduced-motion:reduce)');let carA=null,carTo=null;
+ const park=()=>{carTo=null;if(car)car.classList.remove('go')};
+ const drive=id=>{if(!car||calm.matches||!id||id==='home')return park();if(id===carTo)return;const g=pts.find(x=>x.dataset.p===id),c=g&&g.querySelector('circle');if(!c)return park();
+  const x=+c.getAttribute('cx'),y=+c.getAttribute('cy')-5,d=Math.hypot(x-180,y-160);if(d<40)return park();
+  carTo=id;carB.style.transform=x<180?'scaleX(-1)':'';if(carA)carA.cancel();car.classList.add('go');
+  carA=car.animate([{transform:'translate(180px,163px)'},{transform:`translate(${x}px,${y}px)`}],{duration:Math.min(3600,1000+d*14),easing:'cubic-bezier(.45,0,.3,1)',fill:'forwards'});};
+ const hi=id=>{drive(id);pts.forEach(g=>g.classList.toggle('on',g.dataset.p===id));sur.querySelectorAll('.places li').forEach(l=>l.classList.toggle('on',!!id&&l.dataset.p===id&&l.matches(':hover,:focus,.tap')));};
+ sur.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{const c=t.dataset.c;sur.dataset.c=c;
+  sur.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  sur.querySelectorAll('.places').forEach(u=>u.hidden=u.dataset.c!==c);hi(null);}));
+ sur.querySelectorAll('.places li').forEach(l=>{
+  l.addEventListener('mouseenter',()=>hi(l.dataset.p));l.addEventListener('mouseleave',()=>hi(null));
+  l.addEventListener('focus',()=>hi(l.dataset.p));l.addEventListener('blur',()=>hi(null));
+  l.addEventListener('click',()=>{sur.querySelectorAll('.places li').forEach(x=>x.classList.remove('tap'));l.classList.add('tap');hi(l.dataset.p);});});
+ pts.forEach(g=>{if(g.dataset.p==='home')return;g.addEventListener('mouseenter',()=>g.classList.add('on'));g.addEventListener('mouseleave',()=>g.classList.remove('on'));});}
+document.querySelectorAll('.house-sl').forEach(sl=>{const t=sl.querySelector('.track'),items=[...t.children],dots=sl.querySelector('.dots');
+ items.forEach((_,i)=>{const d=document.createElement('button');d.type='button';d.setAttribute('aria-label',(i+1)+' / '+items.length);d.addEventListener('click',()=>go(i));dots.appendChild(d)});
+ const cur=()=>Math.round(t.scrollLeft/t.clientWidth);
+ const go=i=>{i=(i+items.length)%items.length;t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})};
+ const mark=()=>[...dots.children].forEach((d,i)=>d.setAttribute('aria-current',i===cur()));
+ t.addEventListener('scroll',()=>{clearTimeout(t._m);t._m=setTimeout(mark,60)});mark();
+ sl.querySelector('.prev').addEventListener('click',()=>go(cur()-1));sl.querySelector('.next').addEventListener('click',()=>go(cur()+1));
+ t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});});
+const mb=document.getElementById('menu-btn'),mn=document.getElementById('mainnav');
+const setMenu=o=>{mn.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
+mb.addEventListener('click',()=>setMenu(!mn.classList.contains('open')));
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+/* in-page links: scroll exactly to the section (iOS Safari + scroll-snap could land elsewhere) */
+const root=document.documentElement;let navT;
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href').slice(1),el=id==='top'?null:document.getElementById(id);
+  if(id!=='top'&&!el)return;
+  e.preventDefault();setMenu(false);
+  const head=document.querySelector('header').offsetHeight;
+  const y=el?Math.max(0,el.getBoundingClientRect().top+window.scrollY-head):0;
+  root.style.scrollSnapType='none';clearTimeout(navT);
+  window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  try{history.replaceState(null,'','#'+id)}catch(_){}
+  const done=()=>{clearTimeout(navT);navT=setTimeout(()=>{root.style.scrollSnapType=''},150)};
+  if('onscrollend' in window)window.addEventListener('scrollend',done,{once:true});
+  navT=setTimeout(()=>{root.style.scrollSnapType=''},1500);
+}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+document.addEventListener('click',e=>{if(mn.classList.contains('open')&&!mn.contains(e.target)&&!mb.contains(e.target))setMenu(false)});
+</script>
+
+</body>
+</html>

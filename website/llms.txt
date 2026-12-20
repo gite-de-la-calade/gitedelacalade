@@ -61,4 +61,6 @@
 
 ## Optional
 
-- [Website (German, with English and French versions)](https://terredusoleil.fr/)
+- [Website in French](https://terredusoleil.fr/)
+- [Website in German](https://terredusoleil.fr/de/)
+- [Website in English](https://terredusoleil.fr/en/)
