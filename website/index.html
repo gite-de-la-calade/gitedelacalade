@@ -3,11 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gîte de la Calade</title>
+<title>Gîte de la Calade · Gîte avec piscine à Caussiniojouls, Hérault</title>
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="description" content="Ferienhaus für 4 bis 6 Personen mit Pool in Caussiniojouls, im Weinbaugebiet AOC Faugères, Hérault, Südfrankreich.">
+<meta name="description" content="Maison de campagne pour 4 à 6 personnes avec piscine et vue jusqu'à la mer, à Caussiniojouls (AOC Faugères, Hérault). Ferienhaus mit Pool in Südfrankreich. Holiday home with pool.">
+<link rel="canonical" href="https://terredusoleil.fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gîte de la Calade">
+<meta property="og:title" content="Gîte de la Calade · Caussiniojouls, Hérault">
+<meta property="og:description" content="Maison de campagne avec piscine et vue jusqu'à la mer, pour 4 à 6 personnes. Labellisé Gîtes de France.">
+<meta property="og:url" content="https://terredusoleil.fr/">
+<meta property="og:image" content="https://terredusoleil.fr/img/hero.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -462,23 +473,23 @@ section{padding-block:var(--pad)}
 {
   "@context": "https://schema.org",
   "@type": "VacationRental",
-  "@id": "https://www.gite-de-la-calade.example/#gite",
+  "@id": "https://terredusoleil.fr/#gite",
   "name": "Gîte de la Calade",
-  "url": "https://www.gite-de-la-calade.example/",
+  "url": "https://terredusoleil.fr/",
   "description": "Country-style stone holiday home for 4 to 6 guests with a pool, garden and views over the vineyards to the Mediterranean, in Caussiniojouls in the AOC Faugères wine region, Hérault, southern France.",
   "identifier": "Gîtes de France 34G062",
   "image": [
-    "https://www.gite-de-la-calade.example/img/hero.jpg",
-    "https://www.gite-de-la-calade.example/img/haus.jpg",
-    "https://www.gite-de-la-calade.example/img/pool2.jpg",
-    "https://www.gite-de-la-calade.example/img/wohnen.jpg",
-    "https://www.gite-de-la-calade.example/img/kueche.jpg",
-    "https://www.gite-de-la-calade.example/img/essen.jpg",
-    "https://www.gite-de-la-calade.example/img/zimmer1.jpg",
-    "https://www.gite-de-la-calade.example/img/zimmer2.jpg",
-    "https://www.gite-de-la-calade.example/img/bad.jpg",
-    "https://www.gite-de-la-calade.example/img/terrasse.jpg",
-    "https://www.gite-de-la-calade.example/img/g-schaukel.jpg"
+    "https://terredusoleil.fr/img/hero.jpg",
+    "https://terredusoleil.fr/img/haus.jpg",
+    "https://terredusoleil.fr/img/pool2.jpg",
+    "https://terredusoleil.fr/img/wohnen.jpg",
+    "https://terredusoleil.fr/img/kueche.jpg",
+    "https://terredusoleil.fr/img/essen.jpg",
+    "https://terredusoleil.fr/img/zimmer1.jpg",
+    "https://terredusoleil.fr/img/zimmer2.jpg",
+    "https://terredusoleil.fr/img/bad.jpg",
+    "https://terredusoleil.fr/img/terrasse.jpg",
+    "https://terredusoleil.fr/img/g-schaukel.jpg"
   ],
   "address": {
     "@type": "PostalAddress",
@@ -839,6 +850,10 @@ nodes.forEach(n=>n.dataset.de=n.innerHTML);
 function setLang(l){
   nodes.forEach(n=>{const k=n.dataset.i18n;n.innerHTML=l==="de"?n.dataset.de:(T[l][k]??n.dataset.de);});
   document.documentElement.lang=l;
+  const M={de:["Gîte de la Calade · Ferienhaus mit Pool in Caussiniojouls, Hérault","Ferienhaus für 4 bis 6 Personen mit Pool und Blick bis zum Meer, in Caussiniojouls im Weinbaugebiet AOC Faugères, Hérault, Südfrankreich."],
+    en:["Gîte de la Calade · Holiday home with pool in Caussiniojouls, Hérault","Country-style holiday home for 4 to 6 guests with a pool and views to the sea, in Caussiniojouls in the AOC Faugères wine region, Hérault, southern France."],
+    fr:["Gîte de la Calade · Gîte avec piscine à Caussiniojouls, Hérault","Maison de campagne pour 4 à 6 personnes avec piscine et vue jusqu'à la mer, à Caussiniojouls, au cœur de l'AOC Faugères, Hérault."]};
+  if(M[l]){document.title=M[l][0];const d=document.querySelector('meta[name="description"]');if(d)d.content=M[l][1];}
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   try{localStorage.setItem("lang",l)}catch(e){}
 }
