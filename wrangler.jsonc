@@ -6,5 +6,7 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./website"
-  }
+  },
+  // Needed for Cloudflare's preview builds of branches / pull requests.
+  "previews": {}
 }
